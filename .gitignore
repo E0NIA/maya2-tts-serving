@@ -1,0 +1,8 @@
+# not ours / regenerable / local-only
+upstream/
+hf_card.md
+voices.json
+data/fleurs/
+logs/
+__pycache__/
+*.pyc
