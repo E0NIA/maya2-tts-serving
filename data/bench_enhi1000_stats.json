@@ -1,0 +1,35 @@
+{
+ "en": {
+  "n": 500,
+  "est_s_mean": 10.39,
+  "est_s_p10": 2.97,
+  "est_s_p90": 18.77,
+  "words_min": 2,
+  "words_max": 50,
+  "by_category": {
+   "agent": 3,
+   "short": 75,
+   "long": 75,
+   "full": 347
+  }
+ },
+ "hi": {
+  "n": 500,
+  "est_s_mean": 11.19,
+  "est_s_p10": 2.85,
+  "est_s_p90": 18.74,
+  "words_min": 2,
+  "words_max": 50,
+  "by_category": {
+   "agent": 3,
+   "short": 75,
+   "long": 75,
+   "full": 347
+  }
+ },
+ "_all": {
+  "n": 1000,
+  "est_s_mean": 10.79,
+  "est_hours": 3.0
+ }
+}
