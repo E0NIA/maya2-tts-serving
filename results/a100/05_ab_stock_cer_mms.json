@@ -1,0 +1,75 @@
+{
+ "dir": "/vol/audio/ab1_stock/lanes224",
+ "n": 1169,
+ "cer_pct": 6.65,
+ "median_utt_cer_pct": 4.67,
+ "fail_gt50_pct": 0.34,
+ "by_lang": {
+  "as": {
+   "n": 96,
+   "cer_pct": 11.36
+  },
+  "bn": {
+   "n": 99,
+   "cer_pct": 8.8
+  },
+  "en": {
+   "n": 98,
+   "cer_pct": 2.65
+  },
+  "gu": {
+   "n": 97,
+   "cer_pct": 4.27
+  },
+  "hi": {
+   "n": 96,
+   "cer_pct": 4.52
+  },
+  "kn": {
+   "n": 96,
+   "cer_pct": 6.19
+  },
+  "ml": {
+   "n": 96,
+   "cer_pct": 6.34
+  },
+  "mr": {
+   "n": 100,
+   "cer_pct": 6.09
+  },
+  "or": {
+   "n": 99,
+   "cer_pct": 7.2
+  },
+  "pa": {
+   "n": 96,
+   "cer_pct": 8.19
+  },
+  "ta": {
+   "n": 97,
+   "cer_pct": 7.57
+  },
+  "te": {
+   "n": 99,
+   "cer_pct": 6.59
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 33,
+   "cer_pct": 20.16
+  },
+  "full": {
+   "n": 788,
+   "cer_pct": 6.24
+  },
+  "long": {
+   "n": 173,
+   "cer_pct": 6.4
+  },
+  "short": {
+   "n": 175,
+   "cer_pct": 7.16
+  }
+ }
+}

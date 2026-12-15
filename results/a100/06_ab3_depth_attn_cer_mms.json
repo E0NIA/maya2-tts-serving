@@ -1,0 +1,35 @@
+{
+ "dir": "/vol/audio/ab3_depth_attn/lanes224",
+ "n": 200,
+ "cer_pct": 3.72,
+ "median_utt_cer_pct": 2.5,
+ "fail_gt50_pct": 0.5,
+ "by_lang": {
+  "en": {
+   "n": 100,
+   "cer_pct": 2.55
+  },
+  "hi": {
+   "n": 100,
+   "cer_pct": 5.03
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 6,
+   "cer_pct": 4.74
+  },
+  "full": {
+   "n": 134,
+   "cer_pct": 3.51
+  },
+  "long": {
+   "n": 30,
+   "cer_pct": 3.55
+  },
+  "short": {
+   "n": 30,
+   "cer_pct": 7.89
+  }
+ }
+}

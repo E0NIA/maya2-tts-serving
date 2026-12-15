@@ -1,0 +1,35 @@
+{
+ "dir": "/vol/audio/h100_enhi_stock/lanes224",
+ "n": 1000,
+ "cer_pct": 3.34,
+ "median_utt_cer_pct": 2.29,
+ "fail_gt50_pct": 0.2,
+ "by_lang": {
+  "en": {
+   "n": 500,
+   "cer_pct": 1.84
+  },
+  "hi": {
+   "n": 500,
+   "cer_pct": 5.03
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 6,
+   "cer_pct": 3.28
+  },
+  "full": {
+   "n": 694,
+   "cer_pct": 3.31
+  },
+  "long": {
+   "n": 150,
+   "cer_pct": 3.05
+  },
+  "short": {
+   "n": 150,
+   "cer_pct": 6.05
+  }
+ }
+}

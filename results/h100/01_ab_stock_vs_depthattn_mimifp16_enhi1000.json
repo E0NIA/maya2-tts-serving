@@ -1,0 +1,203 @@
+{
+ "gpu": "NVIDIA H100 80GB HBM3, 81559 MiB, 1980 MHz",
+ "label": "h100_enhi",
+ "seats": 224,
+ "capacity": 2048,
+ "textset": "bench_enhi1000",
+ "ntexts": 1000,
+ "langs": "all",
+ "frames": "base64",
+ "duration": 240.0,
+ "ramp": 10.0,
+ "warm": 20.0,
+ "engines": [
+  {
+   "engine": "stock",
+   "tag": "h100_enhi_stock",
+   "server_cmd": "-m maya3.server --ckpt maya-research/maya2-native --port 8080 --max-seats 224 --capacity 2048 --log-level WARNING"
+  },
+  {
+   "engine": "depth_attn,mimi_fp16",
+   "tag": "h100_enhi_depth_attn+mimi_fp16",
+   "server_cmd": "-m maya_fast.server --ckpt maya-research/maya2-native --port 8080 --max-seats 224 --capacity 2048 --log-level WARNING"
+  }
+ ],
+ "runs": [
+  {
+   "engine": "stock",
+   "tag": "h100_enhi_stock",
+   "lanes": 224,
+   "requests": 8740,
+   "completed": 8740,
+   "errors": {},
+   "audio_s_per_s": 307.54,
+   "stalls": 0,
+   "ttfa_all": {
+    "n": 8740,
+    "p50": 109.215,
+    "p90": 130.03,
+    "p99": 188.12,
+    "max": 210.81,
+    "mean": 97.8397
+   },
+   "ttfa_steady": {
+    "n": 7620,
+    "p50": 109.8,
+    "p90": 129.9,
+    "p99": 188.2,
+    "max": 210.8
+   },
+   "server_ttfa_steady": {
+    "n": 7620,
+    "p50": 91.6,
+    "p90": 110.4,
+    "p99": 168.4,
+    "max": 185.6
+   },
+   "rtf": {
+    "n": 8740,
+    "p50": 0.7198,
+    "p90": 0.749,
+    "p99": 0.8197,
+    "max": 0.9337,
+    "mean": 0.7156
+   },
+   "rtf_steady": {
+    "n": 7620,
+    "p50": 0.7,
+    "p90": 0.7,
+    "p99": 0.8,
+    "max": 0.9
+   },
+   "audio_s": {
+    "n": 8740,
+    "p50": 8.24,
+    "p90": 14.64,
+    "p99": 20.64,
+    "max": 26.08,
+    "mean": 8.5764
+   },
+   "underrun": {
+    "dry_ms": {
+     "n": 8740,
+     "p50": 0.0,
+     "p90": 0.0,
+     "p99": 0.0,
+     "max": 8.31,
+     "mean": 0.0065
+    },
+    "dry_ms_per_audio_min": 0.05,
+    "requests_with_gap20_pct": 0.0,
+    "gaps20_total": 0
+   },
+   "max_gap_ms": {
+    "n": 8740,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "max": 8.31,
+    "mean": 0.0065
+   },
+   "underrun_steady_dry_ms": {
+    "n": 7620,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "max": 8.3
+   },
+   "tick_ms_p50": 53.76081299999669,
+   "tick_ms_p99": 70.43649499996718,
+   "audio_dir": "/vol/audio/h100_enhi_stock/lanes224"
+  },
+  {
+   "engine": "depth_attn,mimi_fp16",
+   "tag": "h100_enhi_depth_attn+mimi_fp16",
+   "lanes": 224,
+   "requests": 10298,
+   "completed": 10298,
+   "errors": {},
+   "audio_s_per_s": 363.0101,
+   "stalls": 0,
+   "ttfa_all": {
+    "n": 10298,
+    "p50": 91.415,
+    "p90": 113.423,
+    "p99": 160.9169,
+    "max": 232.92,
+    "mean": 84.1646
+   },
+   "ttfa_steady": {
+    "n": 8984,
+    "p50": 92.1,
+    "p90": 114.1,
+    "p99": 161.4,
+    "max": 232.9
+   },
+   "server_ttfa_steady": {
+    "n": 8984,
+    "p50": 72.9,
+    "p90": 92.8,
+    "p99": 140.9,
+    "max": 207.5
+   },
+   "rtf": {
+    "n": 10298,
+    "p50": 0.6066,
+    "p90": 0.6442,
+    "p99": 0.6966,
+    "max": 0.8995,
+    "mean": 0.6062
+   },
+   "rtf_steady": {
+    "n": 8984,
+    "p50": 0.6,
+    "p90": 0.6,
+    "p99": 0.7,
+    "max": 0.9
+   },
+   "audio_s": {
+    "n": 10298,
+    "p50": 8.24,
+    "p90": 14.8,
+    "p99": 20.48,
+    "max": 27.04,
+    "mean": 8.5779
+   },
+   "underrun": {
+    "dry_ms": {
+     "n": 10298,
+     "p50": 0.0,
+     "p90": 0.0,
+     "p99": 0.0,
+     "max": 6.4,
+     "mean": 0.0048
+    },
+    "dry_ms_per_audio_min": 0.03,
+    "requests_with_gap20_pct": 0.0,
+    "gaps20_total": 0
+   },
+   "max_gap_ms": {
+    "n": 10298,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "max": 6.4,
+    "mean": 0.0048
+   },
+   "underrun_steady_dry_ms": {
+    "n": 8984,
+    "p50": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "max": 6.4
+   },
+   "tick_ms_p50": 46.87306300002092,
+   "tick_ms_p99": 63.374403000011625,
+   "audio_dir": "/vol/audio/h100_enhi_depth_attn+mimi_fp16/lanes224"
+  }
+ ],
+ "server_log_tail": {
+  "h100_enhi_stock": "\nLoading weights:   0%|          | 0/350 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 350/350 [00:00<00:00, 3782.75it/s]\n",
+  "h100_enhi_depth_attn+mimi_fp16": "[maya_fast] patches: depth_attn,mimi_fp16\n\nLoading weights:   0%|          | 0/350 [00:00<?, ?it/s]\nLoading weights:  23%|██▎       | 79/350 [00:00<00:00, 659.66it/s]\nLoading weights: 100%|██████████| 350/350 [00:00<00:00, 2563.17it/s]\n"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "topk": {
+  "sampled_equal_pct": 100.0,
+  "greedy_equal_pct": 100.0,
+  "stock_us": 79.0,
+  "fast_us_w2": 50.2,
+  "fast_us_w4": 48.9,
+  "fast_us_w8": 50.6,
+  "fast_us_w16": 48.9
+ },
+ "attn": [
+  {
+   "kind": "causal",
+   "Tq": 2,
+   "Tk": 2,
+   "hpp1_us": 78.0,
+   "hpp2_us": 77.3,
+   "hpp4_us": 77.0,
+   "hpp8_us": 77.6,
+   "hpp16_us": 76.5
+  },
+  {
+   "kind": "causal",
+   "Tq": 9,
+   "Tk": 9,
+   "hpp1_us": 76.3,
+   "hpp2_us": 76.3,
+   "hpp4_us": 76.4,
+   "hpp8_us": 76.2,
+   "hpp16_us": 76.4
+  },
+  {
+   "kind": "causal",
+   "Tq": 10,
+   "Tk": 10,
+   "hpp1_us": 78.5,
+   "hpp2_us": 77.0,
+   "hpp4_us": 76.4,
+   "hpp8_us": 76.1,
+   "hpp16_us": 76.0
+  },
+  {
+   "kind": "causal",
+   "Tq": 18,
+   "Tk": 18,
+   "hpp1_us": 77.0,
+   "hpp2_us": 77.6,
+   "hpp4_us": 77.9,
+   "hpp8_us": 77.3,
+   "hpp16_us": 78.3
+  },
+  {
+   "kind": "causal",
+   "Tq": 26,
+   "Tk": 26,
+   "hpp1_us": 77.4,
+   "hpp2_us": 77.3,
+   "hpp4_us": 77.6,
+   "hpp8_us": 77.7,
+   "hpp16_us": 77.8
+  },
+  {
+   "kind": "incr",
+   "Tq": 1,
+   "Tk": 16,
+   "hpp1_us": 77.3,
+   "hpp2_us": 76.9,
+   "hpp4_us": 78.4,
+   "hpp8_us": 76.6,
+   "hpp16_us": 78.7
+  },
+  {
+   "kind": "incr",
+   "Tq": 1,
+   "Tk": 32,
+   "hpp1_us": 77.2,
+   "hpp2_us": 76.4,
+   "hpp4_us": 77.3,
+   "hpp8_us": 76.8,
+   "hpp16_us": 77.1
+  },
+  {
+   "kind": "last",
+   "Tq": 1,
+   "Tk": 26,
+   "hpp1_us": 77.0,
+   "hpp2_us": 77.9,
+   "hpp4_us": 77.9,
+   "hpp8_us": 77.2,
+   "hpp16_us": 77.4
+  }
+ ]
+}

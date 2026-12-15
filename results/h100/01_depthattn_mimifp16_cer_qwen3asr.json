@@ -1,0 +1,35 @@
+{
+ "dir": "/vol/audio/h100_enhi_depth_attn+mimi_fp16/lanes224",
+ "asr": "Qwen3-ASR-1.7B",
+ "n": 1000,
+ "cer_pct": 4.23,
+ "fail_gt50_pct": 0.1,
+ "by_lang": {
+  "en": {
+   "n": 500,
+   "cer_pct": 4.12
+  },
+  "hi": {
+   "n": 500,
+   "cer_pct": 4.36
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 6,
+   "cer_pct": 2.01
+  },
+  "full": {
+   "n": 694,
+   "cer_pct": 4.23
+  },
+  "long": {
+   "n": 150,
+   "cer_pct": 4.2
+  },
+  "short": {
+   "n": 150,
+   "cer_pct": 4.9
+  }
+ }
+}

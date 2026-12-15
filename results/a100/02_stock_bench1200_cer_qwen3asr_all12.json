@@ -1,0 +1,75 @@
+{
+ "dir": "/vol/audio/upstream_b1200/lanes224",
+ "asr": "Qwen3-ASR-1.7B",
+ "n": 1162,
+ "cer_pct": 81.36,
+ "fail_gt50_pct": 75.3,
+ "by_lang": {
+  "as": {
+   "n": 96,
+   "cer_pct": 106.85
+  },
+  "bn": {
+   "n": 99,
+   "cer_pct": 103.93
+  },
+  "en": {
+   "n": 98,
+   "cer_pct": 3.59
+  },
+  "gu": {
+   "n": 97,
+   "cer_pct": 101.79
+  },
+  "hi": {
+   "n": 95,
+   "cer_pct": 3.86
+  },
+  "kn": {
+   "n": 95,
+   "cer_pct": 101.78
+  },
+  "ml": {
+   "n": 95,
+   "cer_pct": 101.16
+  },
+  "mr": {
+   "n": 98,
+   "cer_pct": 22.43
+  },
+  "or": {
+   "n": 99,
+   "cer_pct": 105.67
+  },
+  "pa": {
+   "n": 96,
+   "cer_pct": 101.41
+  },
+  "ta": {
+   "n": 96,
+   "cer_pct": 100.84
+  },
+  "te": {
+   "n": 98,
+   "cer_pct": 103.53
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 33,
+   "cer_pct": 75.25
+  },
+  "full": {
+   "n": 782,
+   "cer_pct": 81.35
+  },
+  "long": {
+   "n": 173,
+   "cer_pct": 81.36
+  },
+  "short": {
+   "n": 174,
+   "cer_pct": 85.49
+  }
+ }
+}

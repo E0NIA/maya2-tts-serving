@@ -1,0 +1,32 @@
+{
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "B": 224,
+ "frames": 60,
+ "configs": {
+  "fp32": {
+   "ms_B224": 25.049,
+   "ms_B64": 8.921
+  },
+  "tf32": {
+   "ms_B224": 11.912,
+   "ms_B64": 4.659,
+   "snr_db_median": 66.92,
+   "snr_db_min": 51.36,
+   "max_abs": 0.00599
+  },
+  "bf16": {
+   "ms_B224": 7.01,
+   "ms_B64": 3.334,
+   "snr_db_median": 44.04,
+   "snr_db_min": 40.03,
+   "max_abs": 0.03375
+  },
+  "fp16": {
+   "ms_B224": 6.972,
+   "ms_B64": 3.303,
+   "snr_db_median": 61.82,
+   "snr_db_min": 48.32,
+   "max_abs": 0.00831
+  }
+ }
+}

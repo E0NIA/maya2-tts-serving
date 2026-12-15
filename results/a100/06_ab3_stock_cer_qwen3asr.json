@@ -1,0 +1,35 @@
+{
+ "dir": "/vol/audio/ab3_stock/lanes224",
+ "asr": "Qwen3-ASR-1.7B",
+ "n": 200,
+ "cer_pct": 3.53,
+ "fail_gt50_pct": 1.5,
+ "by_lang": {
+  "en": {
+   "n": 100,
+   "cer_pct": 3.47
+  },
+  "hi": {
+   "n": 100,
+   "cer_pct": 3.6
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 6,
+   "cer_pct": 1.09
+  },
+  "full": {
+   "n": 134,
+   "cer_pct": 3.47
+  },
+  "long": {
+   "n": 30,
+   "cer_pct": 2.81
+  },
+  "short": {
+   "n": 30,
+   "cer_pct": 11.38
+  }
+ }
+}

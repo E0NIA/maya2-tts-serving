@@ -1,0 +1,35 @@
+{
+ "dir": "/vol/audio/h100_enhi_stock/lanes224",
+ "asr": "Qwen3-ASR-1.7B",
+ "n": 1000,
+ "cer_pct": 4.18,
+ "fail_gt50_pct": 0.1,
+ "by_lang": {
+  "en": {
+   "n": 500,
+   "cer_pct": 4.16
+  },
+  "hi": {
+   "n": 500,
+   "cer_pct": 4.2
+  }
+ },
+ "by_category": {
+  "agent": {
+   "n": 6,
+   "cer_pct": 2.19
+  },
+  "full": {
+   "n": 694,
+   "cer_pct": 4.16
+  },
+  "long": {
+   "n": 150,
+   "cer_pct": 4.28
+  },
+  "short": {
+   "n": 150,
+   "cer_pct": 3.88
+  }
+ }
+}

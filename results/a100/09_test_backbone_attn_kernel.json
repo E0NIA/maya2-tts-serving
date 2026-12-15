@@ -1,0 +1,53 @@
+{
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "rows": [
+  {
+   "case": "short",
+   "pos": [
+    40,
+    160
+   ],
+   "ctx_bucket": 256,
+   "max_abs": 0.0078125,
+   "stock_us": 144.6,
+   "new_us": 72.7,
+   "new_GBps": 1281.3
+  },
+  {
+   "case": "live-mix",
+   "pos": [
+    40,
+    520
+   ],
+   "ctx_bucket": 768,
+   "max_abs": 0.00390625,
+   "stock_us": 471.5,
+   "new_us": 161.0,
+   "new_GBps": 1565.8
+  },
+  {
+   "case": "long",
+   "pos": [
+    400,
+    1400
+   ],
+   "ctx_bucket": 1536,
+   "max_abs": 0.001953125,
+   "stock_us": 1069.8,
+   "new_us": 467.6,
+   "new_GBps": 1714.0
+  },
+  {
+   "case": "live-mix in 2048 bucket",
+   "pos": [
+    40,
+    520
+   ],
+   "ctx_bucket": 2048,
+   "max_abs": 0.00390625,
+   "stock_us": 928.2,
+   "new_us": 158.9,
+   "new_GBps": 1634.7
+  }
+ ]
+}
